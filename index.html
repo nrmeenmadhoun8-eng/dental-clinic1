@@ -1,0 +1,124 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MobileShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">MobileShop</a>
+    <button class="menu-toggle" type="button" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    <nav class="nav">
+      <a href="index.html" class="active">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="icon-btn"><i class="fa-solid fa-magnifying-glass"></i></a>
+      <a href="#" class="icon-btn"><i class="fa-regular fa-user"></i></a>
+      <a href="cart.html" class="icon-btn cart-link"><i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <span class="label">New collection</span>
+        <h1>Find Your<br>New Phone</h1>
+        <p>Latest smartphones and accessories at great prices with fast delivery and secure checkout.</p>
+        <div class="hero-buttons">
+          <a href="shop.html" class="btn">Shop Now</a>
+          <a href="about.html" class="btn btn-light">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12K+</strong><span>Happy Customers</span></div>
+          <div><strong>250+</strong><span>Products</span></div>
+          <div><strong>24/7</strong><span>Support</span></div>
+        </div>
+      </div>
+      <div class="hero-image"><img src="image/جواال.avif" alt="Smartphones"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>Shop by Category</h2>
+        <p>Everything you need for your mobile setup in one place.</p>
+      </div>
+      <div class="categories">
+        <div class="card"><div class="icon">📱</div><h3>Smartphones</h3><p>Newest flagship devices.</p></div>
+        <div class="card"><div class="icon">🎨</div><h3>Cases</h3><p>Minimal and colorful covers.</p></div>
+        <div class="card"><div class="icon">🎧</div><h3>Accessories</h3><p>Audio and charging essentials.</p></div>
+        <div class="card"><div class="icon">⌚</div><h3>Smartwatches</h3><p>Wearables for every day.</p></div>
+      </div>
+    </section>
+
+    <section class="promo-strip">
+      <div>
+        <h3>Up to 30% off accessories</h3>
+        <p>Limited-time offers on earbuds, watches, chargers, and premium cases.</p>
+      </div>
+      <a href="shop.html" class="btn">Explore Deals</a>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>Best Sellers</h2>
+        <p>Top-rated picks loved by our customers.</p>
+      </div>
+      <div class="products">
+        <article class="product-card"><img src="image/tareq-hasan-uvMBSGlMSQQ-unsplash.jpg" alt="iPhone 14 Pro"><span class="tag">Popular</span><h3>iPhone 14 Pro</h3><p class="price">$999</p><p class="stars">★★★★★</p><button class="small-btn add-to-cart" data-name="iPhone 14 Pro" data-price="999">Add To Cart</button></article>
+        <article class="product-card"><img src="image/جوالs23.avif" alt="Samsung Galaxy S23"><span class="tag">New</span><h3>Samsung Galaxy S23</h3><p class="price">$899</p><p class="stars">★★★★★</p><button class="small-btn add-to-cart" data-name="Samsung Galaxy S23" data-price="899">Add To Cart</button></article>
+        <article class="product-card"><img src="image/theregisti-qt9_OfTaaeY-unsplash.jpg" alt="Wireless Earbuds"><span class="tag">Hot</span><h3>Wireless Earbuds</h3><p class="price">$149</p><p class="stars">★★★★★</p><button class="small-btn add-to-cart" data-name="Wireless Earbuds" data-price="149">Add To Cart</button></article>
+        <article class="product-card"><img src="image/daniel-korpai-QhF3YGsDrYk-unsplash.jpg" alt="Apple Watch Series 8"><span class="tag">Top Rated</span><h3>Apple Watch Series 8</h3><p class="price">$399</p><p class="stars">★★★★★</p><button class="small-btn add-to-cart" data-name="Apple Watch Series 8" data-price="399">Add To Cart</button></article>
+      </div>
+    </section>
+
+    <section class="newsletter" id="contact">
+      <div>
+        <h2>Stay Updated</h2>
+        <p>Get the latest deals and new product announcements.</p>
+      </div>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email">
+        <button type="submit" class="btn">Subscribe</button>
+      </form>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>MobileShop</h3>
+        <p>Your modern destination for phones and smart accessories.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Email: hello@mobileshop.com</p>
+        <p>Phone: +970 59 000 0000</p>
+        <p>Location: Gaza, Palestine</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+

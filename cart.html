@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Cart - MobileShop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="index.html" class="logo">MobileShop</a>
+    <nav class="nav nav-static">
+      <a href="index.html">Home</a>
+      <a href="shop.html">Shop</a>
+      <a href="about.html">About</a>
+      <a href="index.html#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <a href="cart.html" class="icon-btn cart-link active-cart"><i class="fa-solid fa-cart-shopping"></i><span id="cart-count">0</span></a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="cart-page">
+      <div class="section-title left">
+        <h2>Your Shopping Cart</h2>
+        <p>Review your selected products before checkout.</p>
+      </div>
+      <div class="cart-layout">
+        <div id="cart-items" class="cart-items"></div>
+        <aside class="cart-summary">
+          <h3>Order Summary</h3>
+          <div class="summary-row"><span>Items</span><span id="items-total">0</span></div>
+          <div class="summary-row"><span>Total</span><span id="cart-total">$0</span></div>
+          <button id="clear-cart" class="btn full">Clear Cart</button>
+          <a href="shop.html" class="btn btn-light full">Continue Shopping</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+    <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>MobileShop</h3>
+        <p>Your modern destination for phones and smart accessories.</p>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p>Email: hello@mobileshop.com</p>
+        <p>Phone: +970 59 000 0000</p>
+        <p>Location: Gaza, Palestine</p>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
+
